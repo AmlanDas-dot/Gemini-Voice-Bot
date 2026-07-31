@@ -1,0 +1,48 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing, caching, and linting
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Logs and Uploads
+logs/*
+uploads/*
+*.log
+!logs/.gitkeep
+!uploads/.gitkeep
+
+# Local Data and Audio storage
+data/temp/*
+data/cache/*
+!data/temp/.gitkeep
+!data/cache/.gitkeep
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build distributions
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,17 @@
+# Web Framework & UI
+streamlit~=1.36.0
+streamlit-mic-recorder~=0.0.8
+
+# AI & Machine Learning Services
+google-genai~=0.3.0
+faster-whisper~=1.0.3
+
+# Audio Processing & TTS
+edge-tts~=7.2.8
+pydub~=0.25.1
+ffmpeg-python~=0.2.0
+
+# Data Validation & Configuration
+pydantic~=2.8.2
+pydantic-settings~=2.4.0
+python-dotenv~=1.0.1
